@@ -35,7 +35,7 @@
       </button>
     </div>
   </header>
-  
+
   <main id="main">
     <section class="page-intro" aria-labelledby="page-title">
       <div class="container">
@@ -83,3 +83,67 @@
               <span class="field__hint">You can book up to 4 places at a time.</span>
             </div>
           </section>
+ <section class="form-section" aria-labelledby="s3-title">
+            <h2 class="form-section__title" id="s3-title"><span class="form-section__num" aria-hidden="true">3</span>Your details</h2>
+            <div class="form-grid-2">
+              <div class="field field--lg">
+                <label class="field__label" for="b-name">Your name</label>
+                <input class="input" id="b-name" name="name" type="text" autocomplete="name" required>
+                <span class="field__error" role="alert" hidden>Please tell us your name.</span>
+              </div>
+              <div class="field field--lg">
+                <label class="field__label" for="b-email">Email address</label>
+                <input class="input" id="b-email" name="email" type="email" autocomplete="email" required>
+                <span class="field__error" role="alert" hidden>Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div class="field field--lg" style="max-width:420px">
+              <label class="field__label" for="b-phone">Phone number <span class="field__hint">(optional)</span></label>
+              <input class="input" id="b-phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+          </section>
+
+          <section class="form-section" aria-labelledby="s4-title">
+            <h2 class="form-section__title" id="s4-title"><span class="form-section__num" aria-hidden="true">4</span>Support to take part <span class="field__hint" style="font-size:15px;font-weight:400">(optional)</span></h2>
+            <fieldset>
+              <legend class="visually-hidden">Support you would like</legend>
+              <div class="support-list">
+                <label class="check"><input type="checkbox" name="support" value="Step-free access"> Step-free access</label>
+                <label class="check"><input type="checkbox" name="support" value="Hearing support"> Hearing support</label>
+                <label class="check"><input type="checkbox" name="support" value="A quiet space or break area"> A quiet space or break area</label>
+                <label class="check"><input type="checkbox" name="support" value="Someone to meet me at the door"> Someone to meet me at the door</label>
+              </div>
+            </fieldset>
+            <div class="field field--lg">
+              <label class="field__label" for="b-notes">Anything else we should know?</label>
+              <textarea class="textarea" id="b-notes" name="notes" rows="3"></textarea>
+            </div>
+          </section>
+
+          <section class="form-section" aria-label="Reminders and consent">
+            <label class="check check--top"><input type="checkbox" id="b-remind" name="remind" checked> Email me a reminder the day before</label>
+            <div>
+              <label class="check check--top"><input type="checkbox" id="b-consent" name="consent" required> I agree to Thrive Together using my details to manage this booking.</label>
+              <span class="field__error" id="consent-error" role="alert" hidden>Please tick the box to confirm.</span>
+            </div>
+            <div class="booking-actions">
+              <button class="btn" type="submit">Reserve my place</button>
+              <a class="btn btn--outline" href="events.html">Cancel</a>
+            </div>
+            <p class="form-note">Free to attend. You can cancel from this page at any time.</p>
+          </section>
+        </form>
+
+        <section class="panel confirmation" id="confirmation" hidden aria-labelledby="conf-title">
+          <div class="confirmation__tick"><img src="images/icons/check-18.svg" alt="" width="28" height="28"></div>
+          <h2 class="confirmation__title" id="conf-title" tabindex="-1">You're booked in</h2>
+          <p class="lead">We've saved your place. A confirmation would be emailed to <strong id="conf-email"></strong> (demo only, nothing was sent).</p>
+          <p>Booking reference <span class="confirmation__ref" id="conf-ref"></span></p>
+          <dl class="summary__rows" id="conf-rows"></dl>
+          <div class="booking-actions">
+            <button class="btn" type="button" id="add-calendar">Add to calendar</button>
+            <button class="btn btn--outline" type="button" id="book-another">Book something else</button>
+            <a class="btn-text" href="events.html">Back to events</a>
+          </div>
+        </section>
+      </div>

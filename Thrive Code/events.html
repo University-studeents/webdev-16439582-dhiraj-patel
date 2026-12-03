@@ -35,3 +35,78 @@
       </button>
     </div>
   </header>
+  <main id="main">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Events</p>
+        <h1 class="h1" id="page-title">What's on</h1>
+        <p class="lead">Friendly, low-pressure events for everyone. Come on your own or bring a friend.</p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-bottom:74px" aria-label="Events">
+      <div class="chips" role="group" aria-label="Filter events by type">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All events</button>
+        <button class="chip" type="button" data-filter="active" aria-pressed="false">Active</button>
+        <button class="chip" type="button" data-filter="creative" aria-pressed="false">Creative</button>
+        <button class="chip" type="button" data-filter="advice" aria-pressed="false">Advice</button>
+        <button class="chip" type="button" data-filter="online" aria-pressed="false">Online</button>
+      </div>
+      <div class="event-grid" id="event-grid">
+          <article class="card event-card" data-category="active">
+            <img class="card__photo" src="images/walk.jpg" alt="Three people walking and talking together in a park" loading="lazy">
+            <div class="card__body">
+              <p class="eyebrow">Every Wednesday · 6pm</p>
+              <h3 class="card__title">Walk and talk</h3>
+              <p class="card__text">A relaxed group walk in the park. All paces welcome.</p>
+              <p class="card__meta">Meet at Elm Gardens Park gate · Free</p>
+              <a class="btn" href="booking.html?item=walk-and-talk" aria-label="Sign up for Walk and talk">Sign up</a>
+            </div>
+          </article>
+          <article class="card event-card" data-category="creative">
+            <img class="card__photo" src="images/craft.jpg" alt="Hands working on paper crafts and wool around a table" loading="lazy">
+            <div class="card__body">
+              <p class="eyebrow">Saturdays · 10am</p>
+              <h3 class="card__title">Coffee and craft morning</h3>
+              <p class="card__text">Bring a project or try something new. Materials provided.</p>
+              <p class="card__meta">The Thrive Centre, Main Hall · Free</p>
+              <a class="btn" href="booking.html?item=coffee-and-craft" aria-label="Sign up for Coffee and craft morning">Sign up</a>
+            </div>
+          </article>
+          <article class="card event-card" data-category="advice">
+            <img class="card__photo" src="images/advice.jpg" alt="An adviser talking through paperwork with a visitor" loading="lazy">
+            <div class="card__body">
+              <p class="eyebrow">First Monday each month · 2pm</p>
+              <h3 class="card__title">Money worries drop-in</h3>
+              <p class="card__text">Free, friendly advice on bills, benefits and budgeting.</p>
+              <p class="card__meta">The Thrive Centre, Main Hall · Free</p>
+              <a class="btn" href="booking.html?item=money-drop-in" aria-label="Sign up for Money worries drop-in">Sign up</a>
+            </div>
+          </article>
+          <article class="card event-card event-card--wide" data-category="online">
+            <picture><source media="(max-width: 1023px)" srcset="images/online-tall.jpg"><img class="card__photo" src="images/online.jpg" alt="A video call on a tablet in a cosy room" loading="lazy"></picture>
+            <div class="card__body">
+              <p class="eyebrow">Thursdays · 7pm · Online</p>
+              <h3 class="card__title">Evening chat circle</h3>
+              <p class="card__text">A small, friendly video chat. Cameras on or off, your choice.</p>
+              <p class="card__meta">Online · Free</p>
+              <a class="btn" href="booking.html?item=evening-chat-circle" aria-label="Sign up for Evening chat circle">Sign up</a>
+            </div>
+          </article>
+      </div>
+
+      <form class="panel newsletter" id="newsletter" novalidate aria-labelledby="news-title">
+        <div>
+          <h2 class="newsletter__title" id="news-title">Never miss an event</h2>
+          <p>Get a short monthly email. No spam, and you can unsubscribe whenever you like.</p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="news-email">Email address</label>
+          <input class="input" id="news-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+          <span class="field__error" role="alert" hidden>Please enter a valid email address.</span>
+        </div>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <p class="form-status" role="status" id="news-status" hidden style="margin-top:16px">Thanks! You're on the list (demo only, nothing was sent).</p>
+    </section>
+  </main>

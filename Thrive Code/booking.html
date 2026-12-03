@@ -35,3 +35,51 @@
       </button>
     </div>
   </header>
+  
+  <main id="main">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / <a href="events.html">Events</a> / Book a place</p>
+        <h1 class="h1" id="page-title">Book a place</h1>
+        <p class="lead">Choose an event or service, pick a time and reserve your place. It only takes a minute.</p>
+      </div>
+    </section>
+
+    <div class="container booking-layout" id="booking-layout">
+      <div class="booking-main">
+
+        <section class="panel my-bookings" id="my-bookings" hidden aria-labelledby="mb-title">
+          <h2 class="my-bookings__title" id="mb-title">Your reservations on this device</h2>
+          <ul id="my-bookings-list"></ul>
+          <p class="form-status" role="status" id="cancel-status" hidden style="margin-top:12px"></p>
+        </section>
+
+        <form class="panel booking-form" id="booking-form" novalidate aria-label="Booking form">
+
+          <section class="form-section" aria-labelledby="s1-title">
+            <h2 class="form-section__title" id="s1-title"><span class="form-section__num" aria-hidden="true">1</span>What would you like to book?</h2>
+            <div class="field field--lg">
+              <label class="field__label" for="item">Event or service</label>
+              <select class="select" id="item" name="item"></select>
+            </div>
+          </section>
+
+          <section class="form-section" aria-labelledby="s2-title">
+            <h2 class="form-section__title" id="s2-title"><span class="form-section__num" aria-hidden="true">2</span>Choose a date and time</h2>
+            <fieldset>
+              <legend class="visually-hidden">Available dates and times</legend>
+              <div class="slot-group" id="slots"></div>
+              <span class="field__error" id="slot-error" role="alert" hidden style="display:block;margin-top:10px">Please choose a date and time.</span>
+            </fieldset>
+            <p class="slot-note">Sample dates and times for this student prototype.</p>
+            <div class="field field--lg" style="max-width:320px">
+              <label class="field__label" for="places">How many places?</label>
+              <select class="select" id="places" name="places">
+                <option value="1">1 place</option>
+                <option value="2">2 places</option>
+                <option value="3">3 places</option>
+                <option value="4">4 places</option>
+              </select>
+              <span class="field__hint">You can book up to 4 places at a time.</span>
+            </div>
+          </section>

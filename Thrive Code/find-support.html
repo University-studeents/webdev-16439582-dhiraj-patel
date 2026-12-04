@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find support | Thrive Together</title>
+  <meta name="description" content="Search local services, groups and drop-ins by postcode.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="urgent-bar" role="note">In a crisis? Call 999, or call Samaritans free on 116 123, any time.</div>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Thrive Together home">
+        <img class="brand__mark" src="images/logo.svg" alt="" width="55" height="43">
+        <span class="brand__name">Thrive Together</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <p class="main-nav__title">Menu</p>
+        <ul class="main-nav__list">
+          <li class="main-nav__home"><a class="main-nav__link" href="index.html">Home<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="find-support.html" aria-current="page">Find support<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="events.html">Events<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="marketplace.html">Marketplace<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="learn.html">Learn<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="get-involved.html">Get involved<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+          <li><a class="main-nav__link" href="contact.html">Contact<img class="main-nav__arrow" src="images/icons/forward-16.svg" alt="" width="16" height="16"></a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--help" href="find-support.html">Get help now</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <img src="images/icons/hamburger-16.svg" alt="" width="16" height="16"><span>Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Find support</p>
+        <h1 class="h1" id="page-title">Find support near you</h1>
+        <p class="lead">Enter your postcode and we'll show services and groups close to you.</p>
+        <form class="panel search-box" id="search-form" novalidate aria-label="Search for support">
+          <div class="field field--lg">
+            <label class="field__label" for="postcode">Your postcode</label>
+            <input class="input" id="postcode" name="postcode" type="text" inputmode="text" autocomplete="postal-code" placeholder="e.g. CV1 5FB">
+            <span class="field__error" id="postcode-error" role="alert" hidden>Please enter a valid UK postcode, for example CV1 5FB.</span>
+          </div>
+          <div class="field field--lg">
+            <label class="field__label" for="support-type">Type of support</label>
+            <select class="select" id="support-type" name="type">
+              <option value="all">All support</option>
+              <option value="listening">Talking and listening</option>
+              <option value="social">Social groups</option>
+              <option value="money">Money and housing</option>
+              <option value="carers">Carers and families</option>
+            </select>
+          </div>
+          <button class="btn" type="submit">Search</button>
+        </form>
+      </div>
+    </section>

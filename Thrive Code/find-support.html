@@ -62,3 +62,58 @@
         </form>
       </div>
     </section>
+ <div class="container results-layout">
+      <aside aria-labelledby="filter-title">
+        <h2 class="results-layout__heading" id="filter-title">Filter results</h2>
+        <div class="filter-list" id="filters">
+          <label class="check"><input type="checkbox" name="free" checked> Free to attend</label>
+          <label class="check"><input type="checkbox" name="evenings"> Evenings and weekends</label>
+          <label class="check"><input type="checkbox" name="stepfree"> Step-free access</label>
+          <label class="check"><input type="checkbox" name="noreferral"> No referral needed</label>
+        </div>
+      </aside>
+      <section aria-labelledby="results-title">
+        <h2 class="visually-hidden" id="results-title">Results</h2>
+        <p class="result-count" id="result-count" aria-live="polite">Showing 4 sample results</p>
+        <ul class="result-list" id="result-list">
+          <li class="card result-card" data-type="listening" data-flags="free evenings noreferral">
+            <div>
+              <p class="eyebrow">TALKING AND LISTENING</p>
+              <h3 class="result-card__title">Community Listening Service</h3>
+              <p class="result-card__text">A friendly person to talk to, in confidence. No appointment needed.</p>
+              <p class="result-card__meta">The Thrive Centre, Elm Gardens · Free · Open weekday evenings</p>
+            </div>
+            <a class="btn btn--outline" href="booking.html?item=listening-service" aria-label="View details and book: Community Listening Service">View details</a>
+          </li>
+          <li class="card result-card" data-type="social" data-flags="free stepfree noreferral">
+            <div>
+              <p class="eyebrow">SOCIAL GROUPS</p>
+              <h3 class="result-card__title">Friday Friends Social Club</h3>
+              <p class="result-card__text">Games, tea and chat for anyone who wants some company.</p>
+              <p class="result-card__meta">The Thrive Centre, Elm Gardens · Free · Step-free access</p>
+            </div>
+            <a class="btn btn--outline" href="booking.html?item=friday-friends" aria-label="View details and book: Friday Friends Social Club">View details</a>
+          </li>
+          <li class="card result-card" data-type="money" data-flags="free noreferral">
+            <div>
+              <p class="eyebrow">MONEY AND HOUSING</p>
+              <h3 class="result-card__title">Money Advice Drop-in</h3>
+              <p class="result-card__text">Help with budgeting, debt and benefits from trained advisers.</p>
+              <p class="result-card__meta">The Thrive Centre, Elm Gardens · Free · No referral needed</p>
+            </div>
+            <a class="btn btn--outline" href="booking.html?item=money-advice" aria-label="View details and book: Money Advice Drop-in">View details</a>
+          </li>
+          <li class="card result-card" data-type="carers" data-flags="free stepfree">
+            <div>
+              <p class="eyebrow">CARERS AND FAMILIES</p>
+              <h3 class="result-card__title">Carers Coffee Morning</h3>
+              <p class="result-card__text">A relaxed monthly meet-up for people looking after someone else.</p>
+              <p class="result-card__meta">The Thrive Centre, Elm Gardens · Free · Step-free access</p>
+            </div>
+            <a class="btn btn--outline" href="booking.html?item=carers-coffee" aria-label="View details and book: Carers Coffee Morning">View details</a>
+          </li>
+        </ul>
+        <p class="panel no-results" id="no-results" hidden>No matches yet. Try removing a filter or choosing "All support".</p>
+      </section>
+    </div>
+  </main>

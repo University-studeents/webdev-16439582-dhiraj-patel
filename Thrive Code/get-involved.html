@@ -70,3 +70,62 @@
         </div>
       </div>
     </section>
+    
+<section class="section" style="padding-top:67px;padding-bottom:0" aria-labelledby="how-title">
+      <div class="container">
+        <h2 class="h2" id="how-title">How it works</h2>
+        <ol class="grid-3 steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <div><h3 class="step__title">Tell us about you</h3><p class="step__text">Fill in the short form below.</p></div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <div><h3 class="step__title">Have a friendly chat</h3><p class="step__text">We'll call you to talk about what suits you.</p></div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <div><h3 class="step__title">Get started</h3><p class="step__text">We'll give you training and a buddy to begin with.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:42px;padding-bottom:73px" aria-labelledby="signup-title">
+      <div class="container">
+        <form class="panel form-card form-card--narrow" id="volunteer-form" novalidate>
+          <h2 class="form-card__title" id="signup-title">Volunteer sign up</h2>
+          <div class="form">
+            <div class="form__pair">
+              <div class="field">
+                <label class="field__label" for="v-name">Your name</label>
+                <input class="input" id="v-name" name="name" type="text" autocomplete="name" required>
+                <span class="field__error" role="alert" hidden>Please tell us your name.</span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="v-email">Email address</label>
+                <input class="input" id="v-email" name="email" type="email" autocomplete="email" required>
+                <span class="field__error" role="alert" hidden>Please enter a valid email address.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="v-role">What would you like to do?</label>
+              <select class="select" id="v-role" name="role">
+                <option>Group helper</option>
+                <option>Friendly caller</option>
+                <option>Website and social media</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="v-message">Anything else we should know? (optional)</label>
+              <textarea class="textarea" id="v-message" name="message" rows="4"></textarea>
+            </div>
+            <button class="btn" type="submit">Send my details</button>
+            <p class="form-note">We only use your details to contact you about volunteering.</p>
+            <p class="form-status" role="status" hidden>Thank you! We'll be in touch soon (demo only, nothing was sent).</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>

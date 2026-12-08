@@ -3,14 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Events | Thrive Together</title>
-  <meta name="description" content="Friendly, low-pressure community events. Come on your own or bring a friend.">
+  <title>Community Events and Groups in Coventry | Thrive Together</title>
+  <meta name="description" content="Friendly, low-pressure events: walk and talk, coffee and craft, money drop-ins and online chat circles. Come on your own or bring a friend.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="Thrive Together">
+  <meta name="theme-color" content="#0b5d5e">
+  <link rel="canonical" href="https://www.thrivetogether.example/events.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Thrive Together">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Community Events and Groups in Coventry | Thrive Together">
+  <meta property="og:description" content="Friendly, low-pressure events: walk and talk, coffee and craft, money drop-ins and online chat circles. Come on your own or bring a friend.">
+  <meta property="og:url" content="https://www.thrivetogether.example/events.html">
+  <meta property="og:image" content="https://www.thrivetogether.example/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Thrive Together logo above “You don’t have to do it alone”">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Community Events and Groups in Coventry | Thrive Together">
+  <meta name="twitter:description" content="Friendly, low-pressure events: walk and talk, coffee and craft, money drop-ins and online chat circles. Come on your own or bring a friend.">
+  <meta name="twitter:image" content="https://www.thrivetogether.example/images/og-image.png">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.thrivetogether.example/"},{"@type":"ListItem","position":2,"name":"Events","item":"https://www.thrivetogether.example/events.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Walk and talk"},{"@type":"ListItem","position":2,"name":"Coffee and craft morning"},{"@type":"ListItem","position":3,"name":"Money worries drop-in"},{"@type":"ListItem","position":4,"name":"Evening chat circle"}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="urgent-bar" role="note">In a crisis? Call 999, or call Samaritans free on 116 123, any time.</div>
+  <div class="account-bar"><div class="container account-bar__inner">
+    <p class="account-bar__text" id="account-text">Got things to sell or give away?</p>
+    <div class="account-bar__btns" id="account-actions"><a class="btn btn--sm btn--ghost-light" href="seller-login.html">Sign in</a><a class="btn btn--sm btn--yellow" href="seller-register.html">Register to sell</a></div>
+  </div></div>
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html" aria-label="Thrive Together home">
@@ -35,6 +62,7 @@
       </button>
     </div>
   </header>
+
   <main id="main">
     <section class="page-intro" aria-labelledby="page-title">
       <div class="container">
@@ -69,7 +97,7 @@
               <p class="eyebrow">Saturdays · 10am</p>
               <h3 class="card__title">Coffee and craft morning</h3>
               <p class="card__text">Bring a project or try something new. Materials provided.</p>
-              <p class="card__meta">The Thrive Centre, Main Hall · Free</p>
+              <p class="card__meta">Thrive Together, Main Hall · Free</p>
               <a class="btn" href="booking.html?item=coffee-and-craft" aria-label="Sign up for Coffee and craft morning">Sign up</a>
             </div>
           </article>
@@ -79,12 +107,12 @@
               <p class="eyebrow">First Monday each month · 2pm</p>
               <h3 class="card__title">Money worries drop-in</h3>
               <p class="card__text">Free, friendly advice on bills, benefits and budgeting.</p>
-              <p class="card__meta">The Thrive Centre, Main Hall · Free</p>
+              <p class="card__meta">Thrive Together, Main Hall · Free</p>
               <a class="btn" href="booking.html?item=money-drop-in" aria-label="Sign up for Money worries drop-in">Sign up</a>
             </div>
           </article>
           <article class="card event-card event-card--wide" data-category="online">
-            <picture><source media="(max-width: 1023px)" srcset="images/online-tall.jpg"><img class="card__photo" src="images/online.jpg" alt="A video call on a tablet in a cosy room" loading="lazy"></picture>
+            <img class="card__photo" src="images/online-tall.jpg" alt="A woman on a video call with two friendly faces on a tablet in a cosy room" loading="lazy">
             <div class="card__body">
               <p class="eyebrow">Thursdays · 7pm · Online</p>
               <h3 class="card__title">Evening chat circle</h3>
@@ -107,11 +135,11 @@
         </div>
         <button class="btn" type="submit">Subscribe</button>
       </form>
-      <p class="form-status" role="status" id="news-status" hidden style="margin-top:16px">Thanks! You're on the list (demo only, nothing was sent).</p>
+      <p class="form-status" role="status" id="news-status" hidden style="margin-top:16px">Thanks! We've noted your email address and will send our next monthly update to it.</p>
     </section>
   </main>
 
-   <footer class="site-footer">
+  <footer class="site-footer">
     <div class="container site-footer__inner">
       <div class="site-footer__grid">
         <div>
@@ -119,7 +147,7 @@
             <img class="brand__mark" src="images/logo-light.svg" alt="" width="48" height="37">
             <span class="brand__name">Thrive Together</span>
           </a>
-          <p class="site-footer__about">A community wellbeing hub for finding support, making friends and feeling better together.</p>
+          <p class="site-footer__about">Find local support, meet your neighbours and take part in community activities in Coventry.</p>
         </div>
         <nav aria-label="Footer">
           <h2 class="site-footer__heading">Explore</h2>
@@ -135,17 +163,17 @@
         <div>
           <h2 class="site-footer__heading">Contact</h2>
           <div class="site-footer__contact">
-            <span>The Thrive Centre, 24 Elm Gardens, Coventry CV1 9ZZ</span>
+            <span>Thrive Together, 24 Elm Gardens, Coventry CV1 9ZZ</span>
             <a href="mailto:hello@thrivetogether.example">hello@thrivetogether.example</a>
             <a href="tel:+441214960123">0121 496 0123</a>
             <span>Mon to Fri 9am to 6pm, Sat 10am to 2pm</span>
           </div>
         </div>
       </div>
-      <p class="site-footer__legal">A student design project for module 505IT. Sample content only.</p>
+      <p class="site-footer__legal">&copy; 2026 Thrive Together. <a href="seller-login.html">Seller login</a></p>
     </div>
   </footer>
   <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
 </body>
 </html>
-

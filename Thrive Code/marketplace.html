@@ -62,5 +62,52 @@
       </button>
     </div>
   </header>
+<main id="main">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Marketplace</p>
+        <h1 class="h1" id="page-title">Marketplace</h1>
+        <p class="lead">Give, swap or sell things you no longer need, and find low-cost items from people nearby. Free items come first.</p>
+        <div class="btns market-intro__actions">
+          <button class="btn" type="button" id="open-sell">Give or sell an item</button>
+          <a class="btn btn--outline" href="#market-grid">Browse items</a>
+          <a class="btn btn--outline" href="seller-login.html">Seller login</a>
+          <button class="btn btn--outline" type="button" id="open-inbox">Messages <span class="market-badge" id="inbox-badge" aria-label="unread messages"></span></button>
+        </div>
+      </div>
+    </section>
 
+    <div class="container market-layout">
+      <aside class="market-filters" aria-labelledby="mf-title">
+        <h2 class="market-filters__title" id="mf-title">Find an item</h2>
+        <div class="field">
+          <label class="field__label" for="m-search">Search</label>
+          <input class="input" id="m-search" type="search" placeholder="e.g. bike, kettle, coat" autocomplete="off">
+        </div>
+        <div class="field">
+          <span class="field__label" id="m-cat-label">Category</span>
+          <div class="market-cats" id="m-cats" role="group" aria-labelledby="m-cat-label">
+            <button class="market-cat" type="button" data-cat="all" aria-pressed="true">All items</button>
+            <button class="market-cat" type="button" data-cat="Furniture" aria-pressed="false">Furniture</button>
+            <button class="market-cat" type="button" data-cat="Home and kitchen" aria-pressed="false">Home and kitchen</button>
+            <button class="market-cat" type="button" data-cat="Clothing" aria-pressed="false">Clothing</button>
+            <button class="market-cat" type="button" data-cat="Books" aria-pressed="false">Books</button>
+            <button class="market-cat" type="button" data-cat="Garden" aria-pressed="false">Garden</button>
+            <button class="market-cat" type="button" data-cat="Bikes and toys" aria-pressed="false">Bikes and toys</button>
+            <button class="market-cat" type="button" data-cat="Marketplace" aria-pressed="false">Marketplace</button>
+          </div>
+        </div>
+            <div class="field">
+          <label class="field__label" for="m-price">Price</label>
+          <select class="select" id="m-price">
+            <option value="any">Any price</option>
+            <option value="free">Free</option>
+            <option value="10">Up to £10</option>
+            <option value="25">Up to £25</option>
+            <option value="100">Up to £100</option>
+          </select>
+        </div>
+        <label class="check"><input type="checkbox" id="m-saved"> Show my saved items only</label>
+        <button class="btn btn--outline" type="button" id="m-reset">Clear filters</button>
+      </aside>
 </html>

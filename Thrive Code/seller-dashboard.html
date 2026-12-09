@@ -78,6 +78,24 @@
           <div class="seller-card"><h2 class="h3">Selling tips</h2><ul class="tick-list"><li>Add clear photos in daylight</li><li>Mention any marks or damage</li><li>Reply within a day to keep buyers keen</li><li>Meet in a public place and never send money first</li></ul></div>
         </div>
       </div>
+<div role="tabpanel" id="panel-1" aria-labelledby="tab-1" class="seller-panel" hidden>
+        <div class="seller-bar"><h2 class="h2">Listings</h2><div class="btns" style="margin:0"><button class="btn btn--outline" type="button" id="l-export">Download as CSV</button><button class="btn" type="button" id="l-add2">Add a listing</button></div></div>
+        <div class="seller-filters">
+          <div class="field"><label class="field__label" for="l-q">Search</label><input class="input" id="l-q" type="search" placeholder="Search your listings"></div>
+          <div class="field"><label class="field__label" for="l-status">Show</label><select class="select" id="l-status"><option value="all">All</option><option value="live">Live</option><option value="sold">Sold</option><option value="hidden">Hidden</option></select></div>
+          <div class="field"><label class="field__label" for="l-sort">Sort by</label><select class="select" id="l-sort"><option value="new">Newest</option><option value="views">Most viewed</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option></select></div>
+        </div>
+        <div class="seller-bulk"><label class="check"><input type="checkbox" id="sel-all"> Select all shown</label>
+          <div class="seller-bulk__bar" id="bulk-bar" hidden role="group" aria-label="Actions for selected listings">
+            <strong id="bulk-count">0 selected</strong>
+            <button class="btn btn--sm btn--outline" type="button" id="bulk-sold">Mark sold</button><button class="btn btn--sm btn--outline" type="button" id="bulk-hide">Hide</button><button class="btn btn--sm btn--outline" type="button" id="bulk-show">Make live</button>
+            <form class="seller-bulk__price" id="bulk-price-form" novalidate><select class="select" id="bulk-mode" aria-label="Price change type"><option value="set">Set price</option><option value="pct">Reduce by %</option></select><label class="visually-hidden" id="bulk-val-label" for="bulk-val">New price in pounds</label><input class="input" id="bulk-val" type="number" min="0" max="999" step="1" placeholder="0"><button class="btn btn--sm" type="submit">Apply</button><span class="seller-price__err" id="bulk-err" role="alert" hidden>Enter a valid amount</span></form>
+            <button class="btn btn--sm btn--outline is-danger-btn" type="button" id="bulk-delete">Delete selected</button><button class="btn-text" type="button" id="bulk-clear">Clear</button>
+          </div></div>
+        <ul class="seller-listings" id="l-list"></ul>
+        <p class="seller-empty" id="l-empty" hidden>You have no listings yet. Choose “Add a listing” to post your first item.</p>
+        <p class="seller-empty" id="l-none" hidden>No listings match. Try a different search or filter.</p>
+      </div>
 
 </body>
 </html>

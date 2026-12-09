@@ -110,4 +110,50 @@
         <label class="check"><input type="checkbox" id="m-saved"> Show my saved items only</label>
         <button class="btn btn--outline" type="button" id="m-reset">Clear filters</button>
       </aside>
+       <section class="market-main" aria-labelledby="market-title">
+        <div class="market-toolbar">
+          <div>
+            <h2 class="market-main__title" id="market-title">Today's picks</h2>
+            <p class="market-count" id="m-count" aria-live="polite"></p>
+          </div>
+          <div class="field market-sort">
+            <label class="field__label" for="m-sort">Sort by</label>
+            <select class="select" id="m-sort">
+              <option value="new">Newest first</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select>
+          </div>
+        </div>
+        <p class="sm">Items marked “Example photo” use illustrative images.</p>
+        <ul class="market-grid" id="market-grid">
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=1"><img class="market-card__img" src="images/market/dining-chair.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price is-free">Free</span><span class="market-card__title">Wooden dining chair</span><span class="market-card__meta">Near CV1 · Yesterday</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=2"><img class="market-card__img" src="images/market/kettle-and-mugs.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£5</span><span class="market-card__title">Kettle and four mugs</span><span class="market-card__meta">Near CV2 · 2 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=3"><img class="market-card__img" src="images/market/winter-coat.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£8</span><span class="market-card__title">Warm winter coat, size M</span><span class="market-card__meta">Near CV3 · 2 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=4"><img class="market-card__img" src="images/market/paperback-books.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price is-free">Free</span><span class="market-card__title">Box of paperback novels</span><span class="market-card__meta">Near CV1 · 3 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=5"><img class="market-card__img" src="images/market/spider-plant.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£3</span><span class="market-card__title">Spider plant in pot</span><span class="market-card__meta">Near CV4 · 4 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=6"><img class="market-card__img" src="images/market/bicycle.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£45</span><span class="market-card__title">Adult bicycle, 21 gears</span><span class="market-card__meta">Near CV5 · 4 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=7"><img class="market-card__img" src="images/market/building-blocks.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£6</span><span class="market-card__title">Wooden building blocks</span><span class="market-card__meta">Near CV2 · 5 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=8"><img class="market-card__img" src="images/market/yoga-mat.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£10</span><span class="market-card__title">Yoga mat and strap</span><span class="market-card__meta">Near CV3 · 5 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=9"><img class="market-card__img" src="images/market/bedside-table.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£12</span><span class="market-card__title">Small bedside table</span><span class="market-card__meta">Near CV1 · 6 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=10"><img class="market-card__img" src="images/market/knitting-wool.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price is-free">Free</span><span class="market-card__title">Knitting wool and needles</span><span class="market-card__meta">Near CV4 · 7 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=11"><img class="market-card__img" src="images/market/frying-pans.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£7</span><span class="market-card__title">Frying pan set</span><span class="market-card__meta">Near CV2 · 8 days ago</span><span class="market-card__meta">Example photo</span></span></a></li>
+          <li class="market-card"><a class="market-card__open" href="marketplace.html?item=12"><img class="market-card__img" src="images/market/scooter.jpg" alt="" width="400" height="400" loading="lazy"><span class="market-card__body"><span class="market-card__price">£15</span><span class="market-card__title">Child’s scooter</span><span class="market-card__meta">Near CV5 · 9 days ago</span><span class="market-card__meta">Example photo</span></span></a></li></ul>
+        <p class="panel no-results" id="m-empty" hidden>Nothing matches yet. Try another category, or clear the filters.</p>
+        <details class="sm" id="market-photo-credits">
+          <summary>Photo credits</summary>
+          <p>Example photos from <a href="https://www.pexels.com/license/">Pexels</a>. The <a href="https://commons.wikimedia.org/wiki/File:Razor_new_a_3619196774_823ec7c717_z.jpg">scooter photo</a> by abbamouse was cropped and resized and is licensed under <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
+          <p>The <a href="https://commons.wikimedia.org/wiki/File:Balance_bike.jpg">balance bike photo</a> by Keiichirou Shikano was resized and is licensed under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</p>
+        </details>
+        <aside class="panel panel--yellow market-safety" aria-labelledby="safe-title">
+          <h2 class="market-safety__title" id="safe-title">Stay safe when you swap</h2>
+          <ul>
+            <li>Meet in a public, well-lit place, and bring a friend if you can.</li>
+            <li>Never share bank details or send money before you see an item.</li>
+            <li>Payment is arranged directly between neighbours. Thrive Together never handles money or takes a fee.</li>
+          </ul>
+        </aside>
+      </section>
+    </div>
+
 </html>

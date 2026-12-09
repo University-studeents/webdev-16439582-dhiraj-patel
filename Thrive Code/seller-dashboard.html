@@ -45,5 +45,39 @@
       </button>
     </div>
   </header>
+  <main id="main">
+    <section class="seller-hero"><div class="container seller-top">
+      <div><p class="breadcrumb"><a href="marketplace.html">Marketplace</a> / Seller centre</p>
+      <h1 class="h1" id="d-hello">Seller centre</h1><p class="lead" id="d-sub"></p></div>
+      <div class="btns"><button class="btn" type="button" id="add-listing">Add a listing</button><a class="btn btn--outline" id="view-shop" href="seller-shop.html">View my shop</a><button class="btn btn--outline" type="button" id="d-signout">Sign out</button></div>
+    </div></section>
+    <section class="section section--tight"><div class="container">
+      <p class="visually-hidden" id="d-live" role="status" aria-live="polite"></p>
+      <div class="seller-shell">
+      <div class="seller-tabs" role="tablist" aria-label="Seller centre sections">
+        <button class="seller-tab" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" type="button">Overview</button>
+        <button class="seller-tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" type="button">Listings</button>
+        <button class="seller-tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" type="button">Messages <span class="market-badge" id="tab-badge" hidden></span></button>
+        <button class="seller-tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" type="button">My shop</button>
+        <button class="seller-tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" type="button">Settings</button>
+      </div>
+      <div class="seller-main">
+
+      <div role="tabpanel" id="panel-0" aria-labelledby="tab-0" class="seller-panel">
+        <div class="seller-stats">
+          <div class="seller-stat"><span id="st-live">0</span><p>Live listings</p></div>
+          <div class="seller-stat"><span id="st-views">0</span><p>Total views</p></div>
+          <div class="seller-stat"><span id="st-unread">0</span><p>Unread messages</p></div>
+          <div class="seller-stat"><span id="st-sold">0</span><p>Items sold</p></div>
+          <div class="seller-stat"><span id="st-earned">£0</span><p>Earned from sales</p></div>
+        </div>
+        <div class="seller-two">
+          <div class="seller-card"><h2 class="h3">Views, last 7 days</h2><div id="ov-chart" class="seller-chart"></div></div>
+          <div class="seller-card"><h2 class="h3">To do</h2><ul class="seller-todo" id="ov-todo"></ul><p class="sm" id="ov-todo-empty" hidden>All caught up. Nice work!</p></div>
+          <div class="seller-card"><h2 class="h3">Latest messages</h2><ul class="seller-mini-list" id="ov-msgs"></ul><p class="sm" id="ov-empty" hidden>No messages yet. When a buyer writes to you, it shows here.</p><button class="btn-text" type="button" data-goto="2">Open messages</button></div>
+          <div class="seller-card"><h2 class="h3">Selling tips</h2><ul class="tick-list"><li>Add clear photos in daylight</li><li>Mention any marks or damage</li><li>Reply within a day to keep buyers keen</li><li>Meet in a public place and never send money first</li></ul></div>
+        </div>
+      </div>
+
 </body>
 </html>

@@ -97,5 +97,64 @@
         <p class="seller-empty" id="l-none" hidden>No listings match. Try a different search or filter.</p>
       </div>
 
+      <div role="tabpanel" id="panel-2" aria-labelledby="tab-2" class="seller-panel" hidden>
+        <div class="seller-bar"><h2 class="h2">Messages and offers</h2><button class="btn btn--outline" type="button" id="m-sim">Add test enquiry</button></div>
+        <p class="seller-empty" id="m-empty" hidden>No messages yet. Buyers who message you from the marketplace appear here.</p>
+        <div class="seller-msgs">
+          <ul class="seller-convs" id="m-list" aria-label="Conversations"></ul>
+          <section class="seller-card seller-thread" id="m-thread" aria-labelledby="m-th-title" hidden>
+            <div class="seller-thread__head"><div><h3 class="h3" id="m-th-title"></h3><p class="sm" id="m-th-sub" style="margin:0"></p></div><button class="btn btn--sm btn--outline" type="button" id="m-sold">Mark item as sold</button></div>
+            <div class="seller-bubbles" id="m-bubbles" aria-live="polite"></div>
+            <div class="seller-quick" id="m-quick" aria-label="Quick replies"></div>
+            <form id="m-form" novalidate><div class="field"><label class="field__label" for="m-reply">Your reply</label><textarea class="textarea" id="m-reply" rows="3" maxlength="400"></textarea><span class="field__error" role="alert" hidden>Please write a reply first.</span></div><button class="btn" type="submit">Send reply</button></form>
+          </section>
+        </div>
+      </div>
+
+      <div role="tabpanel" id="panel-3" aria-labelledby="tab-3" class="seller-panel" hidden>
+        <div class="seller-bar"><h2 class="h2">Customise my shop</h2><a class="btn btn--outline" href="seller-shop.html" id="view-shop2">View public page</a></div>
+        <div class="shopedit">
+        <form class="shopedit__form" id="s-form" novalidate>
+          <fieldset class="seller-card"><legend class="h3">Shop identity</legend>
+            
+        <div class="field"><label class="field__label" for="s-shop">Shop name</label><input class="input" id="s-shop" type="text" maxlength="40" required><span class="field__error" role="alert" hidden>Please enter a shop name.</span></div>
+            
+        <div class="field"><label class="field__label" for="s-tag">Tagline <span class="field__hint">(short, shown under your name)</span></label><input class="input" id="s-tag" type="text" maxlength="70" placeholder="e.g. Tidy home finds, passed on locally"><span class="field__error" role="alert" hidden></span></div>
+            <div class="field"><label class="field__label" for="s-about">About your shop</label><textarea class="textarea" id="s-about" rows="4" maxlength="400" placeholder="Tell buyers who you are and how you sell."></textarea></div>
+          </fieldset>
+          <fieldset class="seller-card"><legend class="h3">Look and feel</legend>
+            <div class="field"><span class="field__label" id="sw-label">Shop colour</span><div class="swatches" id="s-swatches" role="radiogroup" aria-labelledby="sw-label"></div></div>
+            <div class="field"><label class="field__label" for="s-custom">Or choose any colour <span class="field__hint">(we darken it if white text would be hard to read)</span></label><input class="input input--color" id="s-custom" type="color" value="#0f5a52"></div>
+            <div class="form-grid-2"><div class="field"><label class="field__label" for="s-banner-style">Banner</label><select class="select" id="s-banner-style"><option value="color">Solid colour</option><option value="image">My own picture</option></select></div>
+              <div class="field"><label class="field__label" for="s-card">Item card size</label><select class="select" id="s-card"><option value="small">Compact</option><option value="medium">Standard</option><option value="large">Large photos</option></select></div></div>
+            <div class="field" id="s-banner-file-row" hidden><label class="field__label" for="s-banner-file">Banner picture <span class="field__hint">(wide pictures work best)</span></label><input class="input" id="s-banner-file" type="file" accept="image/*"></div>
+            <div class="field"><label class="field__label" for="s-avatar-file">Shop picture or logo</label><input class="input" id="s-avatar-file" type="file" accept="image/*">
+              <div class="seller-inline"><button class="btn-text" type="button" id="s-avatar-colors">Change letter colour</button><button class="btn-text" type="button" id="s-avatar-remove">Remove picture</button></div>
+              <span class="field__error" id="s-img-err" role="alert" hidden></span></div>
+          </fieldset>
+          <fieldset class="seller-card"><legend class="h3">Collection and payment</legend>
+            <div class="seller-checks"><label class="check"><input type="checkbox" id="s-porch"> Porch pick-up</label><label class="check"><input type="checkbox" id="s-pub"> Happy to meet in a public place</label><label class="check"><input type="checkbox" id="s-del"> Local delivery</label></div>
+            
+        <div class="field"><label class="field__label" for="s-fee">Delivery fee in pounds <span class="field__hint">(0 for free)</span></label><input class="input" id="s-fee" type="number" min="0" max="20" step="1" value="0"><span class="field__error" role="alert" hidden>Enter a fee from 0 to 20.</span></div>
+            <div class="seller-checks"><label class="check"><input type="checkbox" id="s-cash"> Cash on collection</label><label class="check"><input type="checkbox" id="s-bank"> Bank transfer on request</label><label class="check"><input type="checkbox" id="s-swap"> Open to swaps</label></div>
+          </fieldset>
+          <fieldset class="seller-card"><legend class="h3">Contact and defaults</legend>
+            
+        <div class="field"><label class="field__label" for="s-area">Pick-up area</label><input class="input" id="s-area" type="text" maxlength="40" required><span class="field__error" role="alert" hidden>Please add your pick-up area.</span></div>
+            <div class="form-grid-2">
+        <div class="field"><label class="field__label" for="s-phone">Phone number <span class="field__hint">(optional)</span></label><input class="input" id="s-phone" type="tel" autocomplete="tel"><span class="field__error" role="alert" hidden></span></div><div class="field"><span class="field__label">Phone on my shop page</span><label class="check"><input type="checkbox" id="s-showphone"> Show my phone number publicly</label></div></div>
+            
+        <div class="field"><label class="field__label" for="s-hours">When are you usually available?</label><input class="input" id="s-hours" type="text" maxlength="90"><span class="field__error" role="alert" hidden></span></div>
+            <div class="form-grid-2"><div class="field"><label class="field__label" for="s-defcond">Default condition for new listings</label><select class="select" id="s-defcond"><option>New</option><option>Like new</option><option>Good</option><option>Used</option></select></div>
+        <div class="field"><label class="field__label" for="s-defarea">Default pick-up area for new listings</label><input class="input" id="s-defarea" type="text" maxlength="40"><span class="field__error" role="alert" hidden></span></div></div>
+          </fieldset>
+          <p class="form-status" id="s-ok" role="status" hidden></p>
+          <div class="btns"><button class="btn" type="submit">Save my shop</button></div>
+        </form>
+        <aside class="shopedit__side" aria-label="Live preview"><div class="shop-preview" id="s-preview"><p class="sm shop-preview__label">Live preview</p>
+          <div class="shop-preview__card"><div class="shop-preview__banner" id="sp-banner"></div><div class="shop-preview__body"><div class="shop-avatar shop-avatar--sm" id="sp-avatar"></div><h3 class="shop-preview__name" id="sp-name"></h3><p class="shop-preview__tag" id="sp-tag"></p><p class="sm" id="sp-bits"></p><span class="shop-preview__btn">Message the seller</span></div></div></div></aside>
+        </div>
+      </div>
+
 </body>
 </html>

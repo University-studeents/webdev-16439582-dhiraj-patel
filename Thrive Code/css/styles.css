@@ -333,3 +333,189 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .my-bookings__what { font-weight: 700; }
 .my-bookings__when { font-size: 14.5px; color: var(--muted); }
 .btn-text { background: none; border: 0; padding: 10px 4px; min-height: 44px; color: var(--teal); font-weight: 600; text-decoration: underline; cursor: pointer; }
+
+/* ==========================================================================
+   TABLET  (Figma 834px)  –  up to 1023px
+   ========================================================================== */
+@media (max-width: 1023px) {
+  :root { --gutter: 36px; --field-h: 48px; --field-bw: 1.6px; --radius-field: 7px; --radius-card: 12px; --radius-panel: 12px; --radius-btn: 7px; }
+  .h1, .page-intro .h1 { font-size: 39px; line-height: 48px; }
+  .h1--hero { font-size: 40px; line-height: 48px; }
+  .h2 { font-size: 30px; line-height: 39px; }
+  .lead, .hero__text .lead { font-size: 17px; line-height: 27px; }
+  .input, .select, .textarea { font-size: 16px; }
+  .input::placeholder, .textarea::placeholder { color: var(--muted-soft); }
+  .check input { accent-color: var(--teal); }
+  .btn { min-height: 48px; padding: 0 24px; font-size: 14.5px; line-height: 20px; }
+  .btn--lg { min-height: 48px; padding: 0 24px; }
+  .link-strong { font-size: 15px; }
+  .eyebrow { font-size: 12.5px; line-height: 19px; }
+
+  /* header */
+  .urgent-bar { min-height: 34px; padding: 7px 12px; font-size: 13px; line-height: 20px; }
+  .site-header__inner { min-height: 77px; gap: 13px; }
+  .brand { gap: 7px; }
+  .brand__mark { width: 43px; height: 33px; }
+  .brand__name { font-size: 18.5px; line-height: 27px; }
+  .main-nav__list { gap: 9px; }
+  .main-nav__link { min-height: 46px; font-size: 14px; line-height: 22px; }
+  .btn--help { min-height: 46px; padding: 0 14px; font-size: 13.5px; border-radius: 7px; }
+
+  /* intro band */
+  .page-intro { padding: 24px 0 38px; }
+  .breadcrumb { margin-bottom: 6px; font-size: 14px; display: flex; align-items: center; min-height: 44px; gap: 4px; }
+  .breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; }
+  .page-intro .h1 { margin-bottom: 10px; }
+
+  /* sections */
+  .section { padding: 36px 0 17px; }
+  .section--tight { padding: 32px 0 38px; }
+  .section__intro { margin-top: 8px; }
+
+  /* hero */
+  .hero__inner { grid-template-columns: 1fr 344px; gap: 24px; padding: 35px 0 38px; min-height: 0; align-items: start; }
+  .hero__text .h1 { margin-bottom: 23px; }
+  .hero__text .lead { margin-bottom: 21px; }
+  .hero__photo { width: 344px; height: 258px; border-radius: 12px; }
+  .hero__actions { gap: 17px; }
+
+  /* help cards become horizontal rows with a tinted icon badge + arrow */
+  .grid-4 { grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+  .help-card { display: grid; grid-template-columns: 38px 1fr 14px; column-gap: 13px; align-items: start; min-height: 104px; padding: 16px 15px; }
+  .help-card__badge { width: 38px; height: 38px; margin: 0; border-radius: 12px; background: var(--mint); display: flex; align-items: center; justify-content: center; }
+  .help-card__badge img { width: 22px; height: 22px; }
+  .help-card__title { font-size: 17px; line-height: 24px; font-weight: 700; }
+  .help-card__text { margin-top: 3px; font-size: 15px; line-height: 23px; }
+  .help-card__arrow { display: block; width: 14px; height: 14px; align-self: end; margin-bottom: 2px; }
+
+  .feature-grid { margin-top: 17px; }
+  .grid-3 { gap: 18px; }
+  .grid-3--tight { gap: 18px; }
+  .feature-grid .card__photo { height: 128px; }
+  .feature-grid .card__body { padding: 16px 18px 12px; }
+  .card__title { font-size: 18px; line-height: 26px; font-weight: 700; }
+  .card__text { margin-top: 7px; font-size: 15px; line-height: 23px; }
+  .card__link { margin-top: 10px; display: inline-flex; align-items: center; min-height: 44px; }
+  .card__photo { height: 128px; }
+
+  /* CTA */
+  .cta__inner { min-height: 181px; padding: 38px 0; align-items: flex-start; }
+  .cta__text .h2 { font-size: 29px; }
+  .cta__text p { margin-top: 8px; font-size: 16px; line-height: 24px; max-width: 469px; }
+  .cta__actions { flex-direction: column; flex-wrap: nowrap; gap: 9px; }
+  .cta__actions .btn, .cta .btn { min-height: 48px; width: 218px; }
+
+  /* coming up */
+  .event-teaser { padding: 17px; min-height: 182px; }
+  .event-teaser .eyebrow { margin-bottom: 8px; }
+  .event-teaser__title { font-size: 17.5px; line-height: 25px; font-weight: 700; }
+  .event-teaser__text { margin-top: 6px; font-size: 15px; line-height: 23px; }
+
+  /* footer */
+  .site-footer__inner { padding: 28px 0 24px; }
+  .site-footer__grid { grid-template-columns: 334px 217px 1fr; gap: 0; padding-bottom: 24px; }
+  .site-footer .brand__name { font-size: 18px; }
+  .site-footer .brand__mark { width: 41px; height: 32px; }
+  .site-footer__about { margin-top: 18px; max-width: 284px; font-size: 15px; line-height: 23px; color: #d6e6e2; }
+  .site-footer__heading { font-size: 16px; margin-bottom: 2px; }
+  .site-footer__links { gap: 0; }
+  .site-footer__links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 600; color: #d6e6e2; }
+  .site-footer__contact { gap: 12px; font-size: 13.5px; margin-top: 14px; color: #d6e6e2; }
+  .site-footer__legal { padding-top: 16px; font-size: 12px; line-height: 19px; color: #d6e6e2; }
+
+  /* find support */
+  .search-box { margin-top: 20px; padding: 18px; gap: 14px; grid-template-columns: 1fr 1fr auto; }
+  .search-box .btn { min-width: 97px; padding: 0 20px; font-size: 15px; border-radius: 7px; }
+  .results-layout { grid-template-columns: 1fr; gap: 24px; padding: 38px 0 40px; }
+  .results-layout aside { padding: 15px 16px 8px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; }
+  .results-layout__heading { font-size: 19px; line-height: 27px; font-weight: 700; }
+  .filter-list { flex-direction: row; flex-wrap: wrap; margin-top: 2px; }
+  .filter-list .check { flex: 1 1 170px; min-height: 50px; font-size: 14px; padding-left: 0; gap: 8px; }
+  .check input { width: 20px; height: 20px; }
+  .result-count { font-weight: 600; }
+  .result-list { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .result-card { grid-template-columns: 1fr; gap: 20px; padding: 19px; align-content: space-between; }
+  .result-card__title { margin-top: 7px; font-size: 19px; line-height: 27px; font-weight: 700; }
+  .result-card__text { margin-top: 7px; font-size: 16px; line-height: 24px; }
+  .result-card__meta { margin-top: 12px; font-size: 14px; line-height: 21px; color: var(--muted-soft); }
+  .result-card .btn { justify-self: start; min-height: 48px; padding: 0 24px; font-size: 14px; }
+  .no-results { grid-column: 1 / -1; }
+
+  /* events */
+  .chips { padding-top: 38px; gap: 8px 8px; }
+  .chip { font-size: 14px; padding: 0 18px; }
+  .event-grid { grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+  .event-card--wide { grid-column: auto; }
+  .event-card .card__photo, .event-card--wide .card__photo { height: 156px; }
+  .event-card .card__body { padding: 14px 18px 18px; }
+  .event-card .eyebrow { margin-bottom: 6px; }
+  .event-card .card__title { font-size: 20px; line-height: 28px; }
+  .event-card .card__text { margin-top: 6px; font-size: 16px; line-height: 24px; }
+  .event-card .card__meta { margin-top: 8px; font-size: 14px; color: var(--muted-soft); }
+  .event-card .btn { margin-top: 12px; min-width: 100px; padding: 0 20px; }
+  .newsletter { margin-top: 18px; padding: 24px; gap: 16px 14px; grid-template-columns: 1fr auto; align-items: end; }
+  .newsletter > :first-child { grid-column: 1 / -1; }
+  .newsletter__title { font-size: 22px; line-height: 29px; font-weight: 700; }
+  .newsletter p { margin-top: 6px; line-height: 24px; }
+
+  /* learn: numbered list becomes one white panel */
+  .five { margin-top: 20px; grid-template-columns: 1fr; gap: 0; background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+  .five__item { display: grid; grid-template-columns: 32px 165px 1fr; column-gap: 12px; align-items: start; border: 0; border-radius: 0; border-top: 1px solid var(--border); padding: 18px; min-height: 0; }
+  .five__item:first-child { border-top: 0; }
+  .five__num { width: 32px; height: 32px; border-radius: 16px; background: var(--mint); font-size: 16px; line-height: 32px; font-weight: 700; text-align: center; }
+  .five__title { margin-top: 3px; font-size: 18px; line-height: 26px; font-weight: 700; }
+  .five__text { margin-top: 0; font-size: 16px; line-height: 24px; padding-left: 50px; }
+  .topic-grid { margin-top: 20px; }
+  .topic-card--wide { grid-column: auto; }
+  .topic-card--wide .card__photo { aspect-ratio: 762 / 335; }
+  .topic-card .card__body, .topic-card--wide .card__body { padding: 16px 18px 6px; }
+  .topic-card .card__text, .topic-card--wide .card__text { font-size: 15px; line-height: 23px; margin-top: 7px; }
+  .callout { margin-top: 36px; padding: 22px; min-height: 126px; gap: 24px; }
+  .callout__title { font-size: 21px; line-height: 29px; font-weight: 700; }
+  .callout p { margin-top: 8px; font-size: 15px; line-height: 23px; }
+  .callout .btn { min-height: 48px; }
+
+  /* get involved */
+  .role-card { padding: 18px; min-height: 242px; }
+  .role-card__badge { width: 37px; height: 37px; border-radius: 11px; background: var(--mint); display: flex; align-items: center; justify-content: center; margin-bottom: 9px; }
+  .role-card__badge img { width: 21px; height: 21px; }
+  .role-card__title { font-size: 18.5px; line-height: 26px; font-weight: 700; }
+  .role-card__text { margin-top: 7px; font-size: 15.5px; line-height: 24px; }
+  .role-card__meta { margin-top: 12px; font-size: 13.5px; line-height: 21px; font-weight: 600; }
+  .steps { margin-top: 24px; }
+  .step { gap: 10px; }
+  .step__num { width: 34px; height: 34px; border-radius: 17px; font-size: 16px; }
+  .step__title { font-size: 17px; line-height: 24px; font-weight: 700; margin-top: 2px; }
+  .step__text { margin-top: 4px; font-size: 15px; line-height: 23px; }
+  .form-card { padding: 24px; }
+  .form-card__title { font-size: 25px; line-height: 32px; }
+  .form { margin-top: 18px; gap: 16px; }
+  .form__pair { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form .btn, .booking-actions .btn { min-height: 48px; }
+
+  /* contact */
+  .contact-layout { grid-template-columns: 414px 1fr; gap: 24px; padding: 38px 0 0; }
+  .contact-side { gap: 20px; }
+  .side-card { padding: 18px; }
+  .side-card__title { font-size: 21px; line-height: 29px; font-weight: 700; }
+  .helpline { margin-top: 12px; }
+  .helpline + .helpline { margin-top: 14px; }
+  .helpline__name { font-size: 16px; line-height: 23px; font-weight: 700; }
+  .helpline__text { font-size: 15px; line-height: 23px; }
+  .find-list { margin-top: 12px; gap: 5px; font-size: 14.5px; line-height: 22px; }
+  .map { margin-top: 16px; height: 117px; }
+  .map__label { top: 43px; width: 259px; }
+  .faq { padding: 34px 0 0; }
+  .faq .grid-3 { margin-top: 17px; gap: 18px; }
+  .faq-card { padding: 17px; min-height: 183px; }
+  .faq-card__title { font-size: 17px; line-height: 25px; font-weight: 700; }
+  .faq-card p { margin-top: 7px; font-size: 15px; line-height: 23px; }
+
+  /* booking */
+  .booking-layout { grid-template-columns: 1fr; gap: 24px; padding: 32px 0 40px; }
+  .summary { position: static; order: -1; display: grid; grid-template-columns: 240px 1fr; }
+  .summary__photo { height: 100%; min-height: 200px; }
+  .booking-form { padding: 24px; gap: 28px; }
+  .form-section__title { font-size: 20px; line-height: 28px; font-weight: 700; }
+  .confirmation { padding: 28px 24px; }
+}

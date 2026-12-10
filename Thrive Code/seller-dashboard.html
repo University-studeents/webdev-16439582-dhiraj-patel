@@ -155,6 +155,34 @@
           <div class="shop-preview__card"><div class="shop-preview__banner" id="sp-banner"></div><div class="shop-preview__body"><div class="shop-avatar shop-avatar--sm" id="sp-avatar"></div><h3 class="shop-preview__name" id="sp-name"></h3><p class="shop-preview__tag" id="sp-tag"></p><p class="sm" id="sp-bits"></p><span class="shop-preview__btn">Message the seller</span></div></div></div></aside>
         </div>
       </div>
+<div role="tabpanel" id="panel-4" aria-labelledby="tab-4" class="seller-panel" hidden>
+        <h2 class="h2">Settings</h2>
+        <form class="seller-card" id="t-form" novalidate>
+          <h3 class="h3">Replies</h3>
+          <div class="field"><label class="field__label" for="t-quick">Quick replies <span class="field__hint">(one per line, up to 8)</span></label><textarea class="textarea" id="t-quick" rows="5"></textarea><span class="field__error" role="alert" hidden>Add at least one quick reply.</span></div>
+          <div class="field"><label class="check"><input type="checkbox" id="t-auto"> Send an automatic reply to new buyers</label></div>
+          <div class="field"><label class="field__label" for="t-auto-text">Automatic reply</label><textarea class="textarea" id="t-auto-text" rows="2" maxlength="200"></textarea></div>
+          <h3 class="h3">Notifications</h3>
+          <div class="seller-checks"><label class="check"><input type="checkbox" id="t-n-msg"> Email me about new messages</label><label class="check"><input type="checkbox" id="t-n-offer"> Email me about offers</label><label class="check"><input type="checkbox" id="t-n-weekly"> Send a weekly summary</label></div>
+          <p class="sm" style="margin:0">Notifications go to: <span id="t-email"></span></p>
+          <p class="form-status" id="t-ok" role="status" hidden>Settings saved.</p>
+          <div class="btns"><button class="btn" type="submit">Save settings</button></div>
+        </form>
+        <form class="seller-card" id="pw-form" novalidate style="margin-top:24px">
+          <h3 class="h3">Change password</h3>
+          
+        <div class="field"><label class="field__label" for="pw-cur">Current password</label><input class="input" id="pw-cur" type="password" autocomplete="current-password"><span class="field__error" role="alert" hidden>That is not your current password.</span></div>
+          <div class="form-grid-2">
+        <div class="field"><label class="field__label" for="pw-new">New password</label><input class="input" id="pw-new" type="password" autocomplete="new-password"><span class="field__error" role="alert" hidden>Use at least 8 characters with a letter and a number.</span></div>
+        <div class="field"><label class="field__label" for="pw-new2">Confirm new password</label><input class="input" id="pw-new2" type="password" autocomplete="new-password"><span class="field__error" role="alert" hidden>The passwords do not match.</span></div></div>
+          <button class="btn-text" type="button" id="pw-show" aria-pressed="false">Show password</button>
+          <p class="form-status" id="pw-status" role="status" hidden></p>
+          <div class="btns"><button class="btn" type="submit">Change password</button></div>
+        </form>
+        <div class="seller-card" style="margin-top:24px"><h3 class="h3">Your data</h3><p class="sm" style="margin:0">Download everything in your shop, or delete your account and all its listings and messages.</p><div class="btns"><button class="btn btn--outline" type="button" id="t-export">Download my data</button><button class="btn btn--outline is-danger-btn" type="button" id="p-delete">Delete my account and data</button></div></div>
+      </div>
 
+      </div></div>
+    </div></section>
 </body>
 </html>

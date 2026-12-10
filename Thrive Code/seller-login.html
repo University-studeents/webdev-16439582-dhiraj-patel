@@ -45,5 +45,74 @@
       </button>
     </div>
   </header>
+
+   <main id="main">
+    <div class="auth">
+      
+    <aside class="auth__brand" aria-label="Why sell here">
+      <p class="auth__eyebrow">Thrive Together</p>
+      <p class="auth__big">Welcome back to your shop</p>
+      <ul class="auth__perks"><li>See new messages and offers</li><li>Update prices, photos and stock</li><li>Mark items as sold in one tap</li><li>Change how your shop looks any time</li></ul>
+      <div class="auth__stats"><div><strong>£0</strong><span>fees, ever</span></div><div><strong>2 min</strong><span>to set up</span></div><div><strong>100%</strong><span>local</span></div></div>
+      <ol class="auth__steps"><li><strong>Post</strong> an item with photos in a couple of minutes.</li><li><strong>Chat</strong> with neighbours and accept offers.</li><li><strong>Meet</strong> in a public place and hand it over.</li></ol>
+    </aside>
+      <section class="auth__panel" aria-labelledby="auth-title">
+        <nav class="auth-switch" aria-label="Seller account"><a href="seller-login.html" aria-current="page">Sign in</a><a href="seller-register.html">Register</a></nav>
+        <p class="breadcrumb"><a href="marketplace.html">Marketplace</a> / Seller sign in</p>
+        <h1 class="h1 auth__title" id="auth-title">Sign in to your shop</h1>
+        <p class="auth__lead">Manage your listings and reply to buyers.</p>
+        <form class="auth__form" id="login-form" novalidate>
+          
+        <div class="field"><label class="field__label" for="l-email">Email address</label><input class="input" id="l-email" type="email" autocomplete="email" inputmode="email" required><span class="field__error" role="alert" hidden>Enter the email you registered with.</span></div>
+          
+        <div class="field"><label class="field__label" for="l-pw">Password</label><input class="input" id="l-pw" type="password" autocomplete="current-password" required><span class="field__error" role="alert" hidden>Please enter your password.</span></div>
+          <button class="btn-text" type="button" id="login-show" aria-pressed="false">Show password</button>
+          <p class="form-status form-status--error" id="login-status" role="alert" hidden></p>
+          <button class="btn btn--lg auth__submit" type="submit">Sign in</button>
+          <p class="auth__alt">New here? <a href="seller-register.html">Create a seller account</a></p>
+        </form>
+        <div class="auth__demo" id="reviewer-box" hidden><div><h2 class="h3">Reviewer access</h2><p class="sm" style="margin:0">Opens Helen's Home Finds, a fully stocked seller account with listings, offers and buyer messages.</p></div><button class="btn btn--yellow" type="button" id="demo-login">Open reviewer account</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Thrive Together home">
+            <img class="brand__mark" src="images/logo-light.svg" alt="" width="48" height="37">
+            <span class="brand__name">Thrive Together</span>
+          </a>
+          <p class="site-footer__about">Find local support, meet your neighbours and take part in community activities in Coventry.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2 class="site-footer__heading">Explore</h2>
+          <ul class="site-footer__links">
+            <li><a href="find-support.html">Find support</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="get-involved.html">Get involved</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__heading">Contact</h2>
+          <div class="site-footer__contact">
+            <span>Thrive Together, 24 Elm Gardens, Coventry CV1 9ZZ</span>
+            <a href="mailto:hello@thrivetogether.example">hello@thrivetogether.example</a>
+            <a href="tel:+441214960123">0121 496 0123</a>
+            <span>Mon to Fri 9am to 6pm, Sat 10am to 2pm</span>
+          </div>
+        </div>
+      </div>
+      <p class="site-footer__legal">&copy; 2026 Thrive Together. <a href="seller-login.html">Seller login</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/seller.js"></script>
+
 </body>
 </html>

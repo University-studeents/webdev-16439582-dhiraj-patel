@@ -45,3 +45,55 @@
       </button>
     </div>
   </header>
+
+  <main id="main">
+    <div class="auth">
+      
+    <aside class="auth__brand" aria-label="Why sell here">
+      <p class="auth__eyebrow">Thrive Together</p>
+      <p class="auth__big">Sell, give and swap with your neighbours</p>
+      <ul class="auth__perks"><li>Your own shop page with your own colours and logo</li><li>Add up to 4 photos per item</li><li>Offers, messages and quick replies in one inbox</li><li>Free to use, for people in the community</li></ul>
+      <div class="auth__stats"><div><strong>£0</strong><span>fees, ever</span></div><div><strong>2 min</strong><span>to set up</span></div><div><strong>100%</strong><span>local</span></div></div>
+      <ol class="auth__steps"><li><strong>Post</strong> an item with photos in a couple of minutes.</li><li><strong>Chat</strong> with neighbours and accept offers.</li><li><strong>Meet</strong> in a public place and hand it over.</li></ol>
+    </aside>
+      <section class="auth__panel" aria-labelledby="auth-title">
+        <nav class="auth-switch" aria-label="Seller account"><a href="seller-login.html">Sign in</a><a href="seller-register.html" aria-current="page">Register</a></nav>
+        <p class="breadcrumb"><a href="marketplace.html">Marketplace</a> / Create a seller account</p>
+        <h1 class="h1 auth__title" id="auth-title">Create your seller account</h1>
+        <p class="auth__lead">It takes about two minutes. You can change everything later.</p>
+        <form class="auth__form" id="reg-form" novalidate>
+          <fieldset class="auth__group"><legend class="auth__legend"><span class="auth__num">1</span> About you</legend>
+            <div class="form-grid-2">
+        <div class="field"><label class="field__label" for="r-name">Your name</label><input class="input" id="r-name" type="text" autocomplete="name" required><span class="field__error" role="alert" hidden>Please enter your name.</span></div>
+        <div class="field"><label class="field__label" for="r-shop">Shop name</label><input class="input" id="r-shop" type="text" maxlength="40" required><span class="field__error" role="alert" hidden>Please enter a shop name.</span></div></div>
+            <div class="form-grid-2">
+        <div class="field"><label class="field__label" for="r-email">Email address</label><input class="input" id="r-email" type="email" autocomplete="email" inputmode="email" required><span class="field__error" role="alert" hidden>Enter a valid email address, like name@example.com.</span></div>
+        <div class="field"><label class="field__label" for="r-phone">Phone number <span class="field__hint">(optional)</span></label><input class="input" id="r-phone" type="tel" autocomplete="tel"><span class="field__error" role="alert" hidden></span></div></div>
+            
+        <div class="field"><label class="field__label" for="r-area">Pick-up area</label><input class="input" id="r-area" type="text" placeholder="e.g. Near CV1" maxlength="40" required><span class="field__error" role="alert" hidden>Please add the area buyers collect from.</span></div>
+          </fieldset>
+          <fieldset class="auth__group"><legend class="auth__legend"><span class="auth__num">2</span> Password</legend>
+            <div class="form-grid-2">
+        <div class="field"><label class="field__label" for="r-pw">Password</label><input class="input" id="r-pw" type="password" autocomplete="new-password" required><span class="field__error" role="alert" hidden>Use at least 8 characters with a letter and a number.</span></div>
+        <div class="field"><label class="field__label" for="r-pw2">Confirm password</label><input class="input" id="r-pw2" type="password" autocomplete="new-password" required><span class="field__error" role="alert" hidden>The passwords do not match.</span></div></div>
+            <div class="pw-meter" aria-live="polite"><div class="pw-meter__track"><div class="pw-meter__bar pw-meter__bar--none" id="pw-bar"></div></div><p class="sm" id="pw-text">Use 8+ characters with a letter and a number</p></div>
+            <button class="btn-text" type="button" id="reg-show" aria-pressed="false">Show password</button>
+          </fieldset>
+          <fieldset class="auth__group"><legend class="auth__legend"><span class="auth__num">3</span> Make it yours</legend>
+            <p class="sm" style="margin:0">Pick a colour for your shop page.</p>
+            <div class="swatches" id="r-swatches" role="radiogroup" aria-label="Shop colour"></div>
+            <p class="sm" style="margin:8px 0 0">What will you mostly sell? (optional)</p>
+            <div class="chip-checks"><label class="chip-check"><input type="checkbox" name="interest" value="Furniture"><span>Furniture</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Home and kitchen"><span>Home and kitchen</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Clothing"><span>Clothing</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Books"><span>Books</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Garden"><span>Garden</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Bikes and toys"><span>Bikes and toys</span></label><label class="chip-check"><input type="checkbox" name="interest" value="Marketplace"><span>Marketplace</span></label></div>
+          </fieldset>
+          <div class="field"><label class="check check--top"><input type="checkbox" id="r-terms" required> <span>I agree to the community selling rules: honest descriptions, safe public meet-ups, no banned items.</span></label><span class="field__error" role="alert" hidden>Please agree to the selling rules to continue.</span></div>
+          <p class="form-status" id="reg-status" role="alert" hidden></p>
+          <button class="btn btn--lg auth__submit" type="submit">Create my seller account</button>
+          <p class="auth__alt">Already registered? <a href="seller-login.html">Sign in</a></p>
+          <p class="sm auth__note">Your seller account is saved in this browser, so sign in from the same device. Passwords are never stored in plain text.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  </body>
+  </html>

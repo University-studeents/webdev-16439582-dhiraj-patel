@@ -3,21 +3,21 @@
 (function () {
   'use strict';
   var ITEMS = [
-    { id:'walk-and-talk', group:'Events', title:'Walk and talk', when:'Every Wednesday, 6pm', where:'Elm Gardens Park, main gate (CV1 9ZY)', photo:'walk', days:[3], time:'18:00', label:'6pm',
+    { id:'walk-and-talk', group:'Events', title:'Walk and talk', when:'Every Wednesday, 6pm', where:'Elm Gardens Park, main gate (E6 1ZY)', photo:'walk', days:[3], time:'18:00', label:'6pm',
       expect:['A gentle walk of about 45 minutes','All paces welcome, with stops for a rest','Tea afterwards if you fancy it'] },
-    { id:'coffee-and-craft', group:'Events', title:'Coffee and craft morning', when:'Saturdays, 10am', where:'Thrive Together, Main Hall, 24 Elm Gardens, CV1 9ZZ', photo:'craft', days:[6], time:'10:00', label:'10am',
+    { id:'coffee-and-craft', group:'Events', title:'Coffee and craft morning', when:'Saturdays, 10am', where:'Thrive Together, Main Hall, 24 Elm Gardens, E6 1ZZ', photo:'craft', days:[6], time:'10:00', label:'10am',
       expect:['Materials and refreshments provided','Bring your own project or try something new','No experience needed'] },
-    { id:'money-drop-in', group:'Events', title:'Money worries drop-in', when:'First Monday each month, 2pm', where:'Thrive Together, Main Hall, 24 Elm Gardens, CV1 9ZZ', photo:'advice', days:[1], time:'14:00', label:'2pm', firstMonday:true,
+    { id:'money-drop-in', group:'Events', title:'Money worries drop-in', when:'First Monday each month, 2pm', where:'Thrive Together, Main Hall, 24 Elm Gardens, E6 1ZZ', photo:'advice', days:[1], time:'14:00', label:'2pm', firstMonday:true,
       expect:['Free, friendly advice on bills, benefits and budgeting','A private chat if you prefer','Bring any letters you are worried about'] },
     { id:'evening-chat-circle', group:'Events', title:'Evening chat circle', when:'Thursdays, 7pm, online', where:'Online (link sent by email)', photo:'online-tall', days:[4], time:'19:00', label:'7pm',
       expect:['A small, friendly video chat','Cameras on or off, your choice','You can leave whenever you like'] },
-    { id:'listening-service', group:'Services', title:'Community Listening Service', when:'Weekday evenings', where:'Thrive Together, 24 Elm Gardens, CV1 9ZZ', photo:'listening-tall', days:[1,2,3,4,5], time:'18:30', label:'6:30pm',
+    { id:'listening-service', group:'Services', title:'Community Listening Service', when:'Weekday evenings', where:'Thrive Together, 24 Elm Gardens, E6 1ZZ', photo:'listening-tall', days:[1,2,3,4,5], time:'18:30', label:'6:30pm',
       expect:['A friendly person to talk to, in confidence','No judgement and no pressure to say more than you want','About 30 minutes'] },
-    { id:'friday-friends', group:'Services', title:'Friday Friends Social Club', when:'Fridays, 2pm', where:'Thrive Together, 24 Elm Gardens, CV1 9ZZ', photo:'friends', days:[5], time:'14:00', label:'2pm',
+    { id:'friday-friends', group:'Services', title:'Friday Friends Social Club', when:'Fridays, 2pm', where:'Thrive Together, 24 Elm Gardens, E6 1ZZ', photo:'friends', days:[5], time:'14:00', label:'2pm',
       expect:['Games, tea and chat','Step-free access','Come on your own or bring a friend'] },
-    { id:'money-advice', group:'Services', title:'Money Advice Drop-in', when:'Tuesdays and Thursdays, 10am', where:'Thrive Together, 24 Elm Gardens, CV1 9ZZ', photo:'support', days:[2,4], time:'10:00', label:'10am',
+    { id:'money-advice', group:'Services', title:'Money Advice Drop-in', when:'Tuesdays and Thursdays, 10am', where:'Thrive Together, 24 Elm Gardens, E6 1ZZ', photo:'support', days:[2,4], time:'10:00', label:'10am',
       expect:['Help with budgeting, debt and benefits','Trained advisers','No referral needed'] },
-    { id:'carers-coffee', group:'Services', title:'Carers Coffee Morning', when:'Monthly, first Saturday, 10:30am', where:'Thrive Together, 24 Elm Gardens, CV1 9ZZ', photo:'gathering', days:[6], time:'10:30', label:'10:30am', firstSaturday:true,
+    { id:'carers-coffee', group:'Services', title:'Carers Coffee Morning', when:'Monthly, first Saturday, 10:30am', where:'Thrive Together, 24 Elm Gardens, E6 1ZZ', photo:'gathering', days:[6], time:'10:30', label:'10:30am', firstSaturday:true,
       expect:['A relaxed meet-up for people looking after someone else','Tea, cake and company','Step-free access'] }
   ];
   var byId = {}; ITEMS.forEach(function (i) { byId[i.id] = i; });

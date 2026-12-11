@@ -7,18 +7,18 @@
   var listingPhotos = window.TTListingPhotos;
 
   var SAMPLE = [
-    { id:1, t:'Wooden dining chair', p:0, c:'Furniture', a:'Near CV1', d:1, img:'chair', photoFile:'images/market/dining-chair.jpg', who:'Helen', cond:'Good', desc:'Sturdy oak chair, a few scuffs. Collect from my porch any weekday after 5pm.' },
-    { id:2, t:'Kettle and four mugs', p:5, c:'Home and kitchen', a:'Near CV2', d:2, img:'mug', photoFile:'images/market/kettle-and-mugs.jpg', who:'Omar', cond:'Used, works well', desc:'Moving out. Kettle is 1.7 litres. Mugs are matching, no chips.' },
-    { id:3, t:'Warm winter coat, size M', p:8, c:'Clothing', a:'Near CV3', d:2, img:'coat', photoFile:'images/market/winter-coat.jpg', who:'Priya', cond:'Like new', desc:'Navy padded coat, worn twice. Hood and two deep pockets.' },
-    { id:4, t:'Box of paperback novels', p:0, c:'Books', a:'Near CV1', d:3, img:'books', photoFile:'images/market/paperback-books.jpg', who:'Dan', cond:'Good', desc:'About 20 novels, mixed genres. Happy for you to take the whole box.' },
-    { id:5, t:'Spider plant in pot', p:3, c:'Garden', a:'Near CV4', d:4, img:'plant', photoFile:'images/market/spider-plant.jpg', who:'Grace', cond:'Healthy', desc:'Easy to care for. Rooted cutting in a terracotta pot.' },
-    { id:6, t:'Adult bicycle, 21 gears', p:45, c:'Bikes and toys', a:'Near CV5', d:4, img:'bike', photoFile:'images/market/bicycle.jpg', who:'Sam', cond:'Used, serviced', desc:'Recently serviced, new brake pads. Helmet not included.' },
-    { id:7, t:'Wooden building blocks', p:6, c:'Bikes and toys', a:'Near CV2', d:5, img:'blocks', photoFile:'images/market/building-blocks.jpg', who:'Aisha', cond:'Good', desc:'Set of 60 blocks in a cloth bag. Suitable for ages 2 and up.' },
-    { id:8, t:'Yoga mat and strap', p:10, c:'Marketplace', a:'Near CV3', d:5, img:'mat', photoFile:'images/market/yoga-mat.jpg', who:'Lee', cond:'Like new', desc:'Non-slip mat, 6mm thick. Used a handful of times.' },
-    { id:9, t:'Small bedside table', p:12, c:'Furniture', a:'Near CV1', d:6, img:'chair', photoFile:'images/market/bedside-table.jpg', who:'Marta', cond:'Good', desc:'One drawer, white finish. Easy to carry in a car.' },
-    { id:10, t:'Knitting wool and needles', p:0, c:'Marketplace', a:'Near CV4', d:7, img:'yarn', photoFile:'images/market/knitting-wool.jpg', who:'Joan', cond:'New', desc:'Assorted wool and needles. Would love it to go to a craft morning.' },
-    { id:11, t:'Frying pan set', p:7, c:'Home and kitchen', a:'Near CV2', d:8, img:'mug', photoFile:'images/market/frying-pans.jpg', who:'Ravi', cond:'Used', desc:'Three non-stick pans, 20, 24 and 28cm. Still in good condition.' },
-    { id:12, t:'Child’s scooter', p:15, c:'Bikes and toys', a:'Near CV5', d:9, img:'bike', photoFile:'images/market/scooter.jpg', who:'Nia', cond:'Good', desc:'Folds flat. Suits ages 5 to 8. Adjustable handlebar.' }
+    { id:1, t:'Wooden dining chair', p:0, c:'Furniture', a:'Near E6', d:1, img:'chair', photoFile:'images/market/dining-chair.jpg', who:'Helen', cond:'Good', desc:'Sturdy oak chair, a few scuffs. Collect from my porch any weekday after 5pm.' },
+    { id:2, t:'Kettle and four mugs', p:5, c:'Home and kitchen', a:'Near E7', d:2, img:'mug', photoFile:'images/market/kettle-and-mugs.jpg', who:'Omar', cond:'Used, works well', desc:'Moving out. Kettle is 1.7 litres. Mugs are matching, no chips.' },
+    { id:3, t:'Warm winter coat, size M', p:8, c:'Clothing', a:'Near E12', d:2, img:'coat', photoFile:'images/market/winter-coat.jpg', who:'Priya', cond:'Like new', desc:'Navy padded coat, worn twice. Hood and two deep pockets.' },
+    { id:4, t:'Box of paperback novels', p:0, c:'Books', a:'Near E6', d:3, img:'books', photoFile:'images/market/paperback-books.jpg', who:'Dan', cond:'Good', desc:'About 20 novels, mixed genres. Happy for you to take the whole box.' },
+    { id:5, t:'Spider plant in pot', p:3, c:'Garden', a:'Near E13', d:4, img:'plant', photoFile:'images/market/spider-plant.jpg', who:'Grace', cond:'Healthy', desc:'Easy to care for. Rooted cutting in a terracotta pot.' },
+    { id:6, t:'Adult bicycle, 21 gears', p:45, c:'Bikes and toys', a:'Near E16', d:4, img:'bike', photoFile:'images/market/bicycle.jpg', who:'Sam', cond:'Used, serviced', desc:'Recently serviced, new brake pads. Helmet not included.' },
+    { id:7, t:'Wooden building blocks', p:6, c:'Bikes and toys', a:'Near E7', d:5, img:'blocks', photoFile:'images/market/building-blocks.jpg', who:'Aisha', cond:'Good', desc:'Set of 60 blocks in a cloth bag. Suitable for ages 2 and up.' },
+    { id:8, t:'Yoga mat and strap', p:10, c:'Marketplace', a:'Near E12', d:5, img:'mat', photoFile:'images/market/yoga-mat.jpg', who:'Lee', cond:'Like new', desc:'Non-slip mat, 6mm thick. Used a handful of times.' },
+    { id:9, t:'Small bedside table', p:12, c:'Furniture', a:'Near E6', d:6, img:'chair', photoFile:'images/market/bedside-table.jpg', who:'Marta', cond:'Good', desc:'One drawer, white finish. Easy to carry in a car.' },
+    { id:10, t:'Knitting wool and needles', p:0, c:'Marketplace', a:'Near E13', d:7, img:'yarn', photoFile:'images/market/knitting-wool.jpg', who:'Joan', cond:'New', desc:'Assorted wool and needles. Would love it to go to a craft morning.' },
+    { id:11, t:'Frying pan set', p:7, c:'Home and kitchen', a:'Near E7', d:8, img:'mug', photoFile:'images/market/frying-pans.jpg', who:'Ravi', cond:'Used', desc:'Three non-stick pans, 20, 24 and 28cm. Still in good condition.' },
+    { id:12, t:'Child’s scooter', p:15, c:'Bikes and toys', a:'Near E16', d:9, img:'bike', photoFile:'images/market/scooter.jpg', who:'Nia', cond:'Good', desc:'Folds flat. Suits ages 5 to 8. Adjustable handlebar.' }
   ];
   /* Neighbour profiles shown on listings */
   var SELLERS = {

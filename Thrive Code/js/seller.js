@@ -74,7 +74,7 @@
   function profile(u) { var p = u.profile || (u.profile = newProfile()); var d = newProfile(); Object.keys(d).forEach(function (k) { if (p[k] === undefined) { p[k] = d[k]; } }); return p; }
 
   function seed(u) {
-    var L = load(K_LIST, []), M = load(K_MSGS, []), area = u.area || 'Near CV1';
+    var L = load(K_LIST, []), M = load(K_MSGS, []), area = u.area || 'Near E6';
     function mk(t, p, c, cond, desc, status, hrs, views, extra) { var l = { id: uid(), sellerId: u.id, t: t, p: p, c: c, cond: cond, a: area, desc: desc, status: status, created: ago(hrs), photo: '', photos: [], offers: false, qty: 1, pinned: false, views: views }; Object.keys(extra || {}).forEach(function (k) { l[k] = extra[k]; }); return l; }
     var a = mk('Solid oak coffee table', 20, 'Furniture', 'Good', 'Solid oak, 90 x 50 cm and 45 cm high. A few light ring marks on the top, otherwise sturdy. Fits in a hatchback with the seats down. From a smoke-free home.', 'live', 30, 48, { offers: true, pinned: true });
     var b = mk('Crime and thriller paperbacks', 0, 'Books', 'Good', 'About 15 crime and thriller paperbacks, mostly Ian Rankin and Val McDermid. Free to a good home, please take the whole box.', 'live', 70, 31, {});
@@ -172,7 +172,7 @@
       if (u) { go(u); return; }
       var salt = uid();
       hashPw(REVIEWER.password, salt).then(function (h) {
-        u = { id: uid(), name: 'Helen Marsh', shop: 'Helen\u2019s Home Finds', email: REVIEWER.email, phone: '07700 900123', area: 'Earlsdon, CV5', salt: salt, hash: h, created: new Date().toISOString(), profile: newProfile('#7a2e8e'), traffic: {} };
+        u = { id: uid(), name: 'Helen Marsh', shop: 'Helen\u2019s Home Finds', email: REVIEWER.email, phone: '07700 900123', area: 'Manor Park, E12', salt: salt, hash: h, created: new Date().toISOString(), profile: newProfile('#7a2e8e'), traffic: {} };
         var all = users(); all.push(u); save(K_USERS, all); seed(u); go(u);
       });
     });

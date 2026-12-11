@@ -36,7 +36,7 @@
     }
   }
   function validEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }
-  // Loose UK postcode check, e.g. CV1 5FB, SW1A 1AA, M1 1AE
+  // Loose UK postcode check, e.g. E6 2AB, SW1A 1AA, M1 1AE
   function validPostcode(v) { return /^[A-Za-z]{1,2}\d[A-Za-z\d]?\s*\d[A-Za-z]{2}$/.test(v.trim()); }
 
   function wireForm(form, rules, statusEl) {
